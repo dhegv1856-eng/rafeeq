@@ -148,14 +148,17 @@ export default async function Page({
             />
 
             <div
-              className="
-                rounded-[28px]
-                border
-                border-[#E8DFC8]
-                bg-[#FFFDF8]
-                p-3 md:p-10
-              "
-            >
+              
+  className="
+    rounded-[28px]
+    border
+    border-[#E8DFC8]
+    bg-[#FFFDF8]
+    p-4
+    md:p-10
+  "
+>
+            
 
                 
 
@@ -169,30 +172,77 @@ export default async function Page({
                 ﷽
               </div>
               <p
-               className="
-  text-right
-  text-[26px]
-  md:text-[42px]
-  leading-[2]
-  md:leading-[2.9]
-  text-[#222]
-  font-medium
-"
+              
+  dir="rtl"
+  className="
+    text-right
+    text-justify
+    text-[24px]
+    md:text-[42px]
+    leading-[2.4]
+    md:leading-[2.9]
+    text-[#222]
+    font-medium
+    break-words
+  "
                 style={{
                   fontFamily:
                     "'Amiri','Scheherazade New','Noto Naskh Arabic',serif",
                 }}
               >
                 {verses.map((verse: any, index: number) => (
-  <Verse
-    key={verse.id}
-    verse={verse}
-    index={index}
-    surahId={Number(id)}
-    surahName={chapter.name_arabic}
-    totalVerses={verses.length}
-  />
+  <span key={verse.id}>
+    {verse.text_uthmani}
+
+    <span
+      className="
+        relative
+        inline-flex
+        items-center
+        justify-center
+        w-10
+        h-10
+        mx-1
+        align-middle
+      "
+    >
+      <svg
+        viewBox="0 0 100 100"
+        className="absolute inset-0 w-full h-full"
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+      >
+        <path
+          d="M50 5
+             L61 18
+             L78 22
+             L82 39
+             L95 50
+             L82 61
+             L78 78
+             L61 82
+             L50 95
+             L39 82
+             L22 78
+             L18 61
+             L5 50
+             L18 39
+             L22 22
+             L39 18
+             Z"
+          stroke="#B9923F"
+          strokeWidth="3"
+          fill="#FFFDF8"
+        />
+      </svg>
+
+      <span className="absolute inset-0 flex items-center justify-center text-[15px] font-bold text-[#8B6B2E]">
+        {index + 1}
+      </span>
+    </span>{" "}
+  </span>
 ))}
+
               </p>
 
             </div>
