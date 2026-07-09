@@ -171,25 +171,30 @@ export default async function Page({
               >
                 ﷽
               </div>
-              <p
-              
+   <p
   dir="rtl"
   className="
     text-right
-    text-justify
     text-[24px]
-    md:text-[42px]
-    leading-[2.4]
-    md:leading-[2.9]
+    md:text-[40px]
+    leading-[2.2]
+    md:leading-[2.5]
     text-[#222]
-    font-medium
-    break-words
+    font-normal
   "
+  style={{
+    fontFamily:
+      "'Amiri','Scheherazade New','Noto Naskh Arabic',serif",
+    textAlign: "justify",
+    textAlignLast: "justify",
+    wordSpacing: "0.05em",
+  }}
+>
                 style={{
                   fontFamily:
                     "'Amiri','Scheherazade New','Noto Naskh Arabic',serif",
                 }}
-              >
+              
                 {verses.map((verse: any, index: number) => (
   <span key={verse.id}>
     {verse.text_uthmani}
@@ -200,8 +205,8 @@ export default async function Page({
         inline-flex
         items-center
         justify-center
-        w-10
-        h-10
+        w-8
+        h-8
         mx-1
         align-middle
       "
