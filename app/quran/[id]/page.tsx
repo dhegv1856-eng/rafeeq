@@ -169,13 +169,15 @@ export default async function Page({
                 ﷽
               </div>
               <p
-                className="
-                  text-right
-                  text-[42px]
-                  leading-[2.9]
-                  text-[#222]
-                  font-medium
-                "
+               className="
+  text-right
+  text-[22px]
+  md:text-[42px]
+  leading-[2.3]
+  md:leading-[2.9]
+  text-[#222]
+  font-medium
+"
                 style={{
                   fontFamily:
                     "'Amiri','Scheherazade New','Noto Naskh Arabic',serif",
