@@ -67,7 +67,7 @@ export default async function Page({
         <div
           className="
             w-full
-            max-w-4xl
+            max-w-6xl
             rounded-[40px]
             border-2
             border-[#D8C9A3]
@@ -153,7 +153,7 @@ export default async function Page({
                 border
                 border-[#E8DFC8]
                 bg-[#FFFDF8]
-                p-10
+                p-3 md:p-10
               "
             >
 
@@ -171,9 +171,9 @@ export default async function Page({
               <p
                className="
   text-right
-  text-[22px]
+  text-[26px]
   md:text-[42px]
-  leading-[2.3]
+  leading-[2]
   md:leading-[2.9]
   text-[#222]
   font-medium
