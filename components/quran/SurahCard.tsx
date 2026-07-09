@@ -95,7 +95,7 @@ export default function SurahCard({
         `}
       >
 
-        <div className="relative p-6">
+        <div className="relative p-4 md:p-6">
 
           <div
             className="
@@ -115,13 +115,13 @@ export default function SurahCard({
             <div
               className="
                 flex
-                h-14
-                w-14
+                h-12
+                w-12
                 items-center
                 justify-center
                 rounded-full
                 bg-white/70
-                text-xl
+                text-lg
                 font-black
                 shadow
               "
@@ -131,7 +131,7 @@ export default function SurahCard({
 
             <button
               className="
-                text-2xl
+                text-xl
                 text-yellow-500
                 hover:scale-110
                 transition
@@ -145,7 +145,7 @@ export default function SurahCard({
           <h2
             className={`
               mt-6
-              text-3xl
+              text-2xl md:text-3xl
               font-black
               ${theme.text}
             `}
@@ -153,11 +153,11 @@ export default function SurahCard({
             {surah.name}
           </h2>
 
-          <p className="mt-2 text-slate-500">
+          <p className="mt-1 text-sm text-slate-500">
             {surah.englishName}
           </p>
 
-          <div className="mt-5 flex gap-2 flex-wrap">
+          <div className="mt-3flex gap-2 flex-wrap">
 
           </div>
           <div className="mt-5 flex flex-wrap gap-2">
@@ -208,13 +208,13 @@ export default function SurahCard({
           <Link
             href={`/quran/${surah.id}`}
             className={`
-              mt-7
+              mt-5
               flex
               items-center
               justify-center
-              rounded-2xl
-              px-5
-              py-3
+              rounded-xl
+              px-4
+              py-2.5
               font-bold
               text-white
               shadow-md
