@@ -6,16 +6,22 @@ import { motion, AnimatePresence } from "framer-motion";
 export default function SplashScreen() {
 
   const [show, setShow] = useState(true);
+useEffect(() => {
+  const alreadyShown = sessionStorage.getItem("splashShown");
 
-  useEffect(() => {
+  if (alreadyShown) {
+    setShow(false);
+    return;
+  }
 
-    const timer = setTimeout(() => {
-      setShow(false);
-    }, 12000);
+  sessionStorage.setItem("splashShown", "true");
 
-    return () => clearTimeout(timer);
+  const timer = setTimeout(() => {
+    setShow(false);
+  }, 12000);
 
-  }, []);
+  return () => clearTimeout(timer);
+}, []);
 
   return (
 
